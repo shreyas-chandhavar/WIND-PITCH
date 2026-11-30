@@ -21,7 +21,7 @@
 - [ ] **Private-information sweep:** inspect all 138 initially committed files (including source-code comments, text files, metadata and model containers) for identifying information, credentials, absolute paths and unintended third-party content. Prior local pattern screening is not a comprehensive secret scan.
 - [ ] **Third-party data permission:** confirm source, attribution and redistribution terms for `models/matlab_recovered/Cp_Ct_Cq.NREL5MW.txt`. The file identifies itself as generated using the ROSCO toolbox. Do not equate that statement with a verified distribution license.
 - [ ] **Project license:** make an explicit choice regarding independent author-created code and documentation, without implying the upstream ROSCO Apache 2.0 notice covers all files.
-- [ ] **Manifest maintenance:** update any package-level README hash/size record following the presentation revision; the 112 original MATLAB/Simulink source hashes should remain untouched.
+- [x] **Manifest maintenance:** refreshed the package-level README hash/size record after the presentation revision; the 112 original MATLAB/Simulink source hashes were not modified.
 - [ ] **Public visibility:** change the repository from private only after the above issues have been resolved and the final GitHub view has been checked.
 
 ## Scientific and engineering qualification — explicitly unresolved
