@@ -18,11 +18,11 @@
 
 ## Checks still open before public visibility
 
-- [ ] **Private-information sweep:** inspect all 138 initially committed files (including source-code comments, text files, metadata and model containers) for identifying information, credentials, absolute paths and unintended third-party content. Prior local pattern screening is not a comprehensive secret scan.
-- [ ] **Third-party data permission:** confirm source, attribution and redistribution terms for `models/matlab_recovered/Cp_Ct_Cq.NREL5MW.txt`. The file identifies itself as generated using the ROSCO toolbox. Do not equate that statement with a verified distribution license.
-- [ ] **Project license:** make an explicit choice regarding independent author-created code and documentation, without implying the upstream ROSCO Apache 2.0 notice covers all files.
+- [x] **Targeted private-information sweep:** inspected 90 readable files, 16 decompressed Simulink containers (340 archive entries), 29 decompressed MATLAB MAT containers, and 3 PNG files for credential patterns, personal email addresses and account paths. No credible matches identified. This is not a formal exhaustive secret audit or proof of absence.
+- [x] **Third-party provenance/attribution:** the aerodynamic coefficient table was matched byte-for-byte to the file in upstream `NatLabRockies/ROSCO/Examples/Test_Cases/NREL-5MW/`; the ROSCO Apache-2.0 license is retained. The upstream reference is documented in [Rights and Attribution](../RIGHTS_AND_ATTRIBUTION.md). Attribution verification is not a legal opinion about underlying data rights.
+- [x] **Conservative project rights status documented:** original independent materials are not offered under a separate open-source license; upstream license obligations remain preserved. A future permissive license would need the author's explicit decision. See [Rights and Attribution](../RIGHTS_AND_ATTRIBUTION.md).
 - [x] **Manifest maintenance:** refreshed the package-level README hash/size record after the presentation revision; the 112 original MATLAB/Simulink source hashes were not modified.
-- [ ] **Public visibility:** change the repository from private only after the above issues have been resolved and the final GitHub view has been checked.
+- [ ] **Public visibility:** GitHub repository currently remains private. The connected integration does not expose a repository-visibility change. The repository owner must use GitHub's Settings > General > Danger Zone > Change repository visibility for publication. The previously exposed GitHub PAT must also be revoked through account settings; token status cannot be verified from this integration.
 
 ## Scientific and engineering qualification — explicitly unresolved
 
@@ -38,4 +38,4 @@ These qualification gaps are **documented limitations**, not grounds to discard 
 
 The study demonstrates a meaningful **control-performance versus actuator-duty and structural-load trade-off**, not an unqualified controller improvement. In the 15/18 m/s paired study the modified controller reduced rotor-speed RMS error versus the retuned R4 baseline. It also raised pitch travel at both conditions and tower-base short-term DEL at 18 m/s. The provisional 5% mean peak-overspeed screen was not met.
 
-**Disposition:** the simulation research may be described as completed; public portfolio release remains **pending the publication checks above**. No additional simulations are required to make the existing engineering finding publishable with honest boundaries.
+**Disposition:** the simulation research is completed and its contents have been reviewed for portfolio use. The repository remains **private until the owner performs account-level credential revocation and the deliberate visibility change**. No additional simulations are required to publish the existing findings with the documented boundaries.
