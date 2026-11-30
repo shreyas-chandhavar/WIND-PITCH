@@ -77,10 +77,12 @@ The curated source package preserves selected original MATLAB/Simulink files byt
 
 ## Software, data provenance and licensing
 
+For provenance and reuse terms, see [Rights and Attribution](RIGHTS_AND_ATTRIBUTION.md).
+
 - **[ROSCO](https://github.com/NatLabRockies/ROSCO), v2.10.6**: the modified controller is based on upstream open-source ROSCO; its Apache License 2.0 is retained in [third_party/ROSCO_LICENSE.txt](third_party/ROSCO_LICENSE.txt). The controller patch is **not** an upstream ROSCO release.
 - **[OpenFAST](https://github.com/OpenFAST/openfast)** and TurbSim: simulation tools referenced by this study, not redistributed here as software packages.
-- **NREL 5-MW reference turbine:** reference model underlying both study levels. The included rotor-performance text identifies itself as generated using the ROSCO toolbox; attribution and redistribution provenance should be reviewed before any broader redistribution.
-- No separate license has yet been declared for the independently authored WIND-PITCH code or documents. The upstream ROSCO license does **not** automatically license all original project materials.
+- **NREL 5-MW reference turbine:** reference model underlying both study levels. The included rotor-performance text was compared byte-for-byte with the same file in the official ROSCO repository; details and upstream attribution are documented in [Rights and Attribution](RIGHTS_AND_ATTRIBUTION.md).
+- No separate open-source license is granted for independently authored WIND-PITCH code or documents. Original material remains under its respective copyright and other applicable rights; upstream ROSCO components retain their own license terms.
 
 **Research-only release.** The results do not constitute an OEM controller assessment, certification, design-load campaign, or approval for field use.
 
