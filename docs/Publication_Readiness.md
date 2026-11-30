@@ -1,7 +1,7 @@
 # WIND-PITCH | Publication Readiness & Release Scope
 
 **Review date:** 30 November 2026  
-**Current visibility:** Private GitHub repository  
+**Current visibility:** Public GitHub repository (confirmed through GitHub on 30 November 2026)  
 **Engineering decision:** Research candidate retained; **not approved for turbine deployment**
 
 ## Completed release checks
@@ -16,13 +16,14 @@
 - [x] Six matched turbulent seed comparisons at 15 and 18 m/s, selected data tables, and plots included.
 - [x] Reproducibility limits and deployment restrictions prominently disclosed in README.
 
-## Checks still open before public visibility
+## Public-release status and remaining account security
 
 - [x] **Targeted private-information sweep:** inspected 90 readable files, 16 decompressed Simulink containers (340 archive entries), 29 decompressed MATLAB MAT containers, and 3 PNG files for credential patterns, personal email addresses and account paths. No credible matches identified. This is not a formal exhaustive secret audit or proof of absence.
 - [x] **Third-party provenance/attribution:** the aerodynamic coefficient table was matched byte-for-byte to the file in upstream `NatLabRockies/ROSCO/Examples/Test_Cases/NREL-5MW/`; the ROSCO Apache-2.0 license is retained. The upstream reference is documented in [Rights and Attribution](../RIGHTS_AND_ATTRIBUTION.md). Attribution verification is not a legal opinion about underlying data rights.
 - [x] **Conservative project rights status documented:** original independent materials are not offered under a separate open-source license; upstream license obligations remain preserved. A future permissive license would need the author's explicit decision. See [Rights and Attribution](../RIGHTS_AND_ATTRIBUTION.md).
 - [x] **Manifest maintenance:** refreshed the package-level README hash/size record after the presentation revision; the 112 original MATLAB/Simulink source hashes were not modified.
-- [ ] **Public visibility:** GitHub repository currently remains private. The connected integration does not expose a repository-visibility change. The repository owner must use GitHub's Settings > General > Danger Zone > Change repository visibility for publication. The previously exposed GitHub PAT must also be revoked through account settings; token status cannot be verified from this integration.
+- [x] **Public visibility:** GitHub reports the WIND-PITCH repository as public on 30 November 2026; the main branch and project documentation are accessible.
+- [ ] **Account security:** revoke the previously exposed GitHub personal access token if it remains active; revocation status cannot be checked using the repository connector. Revocation does not undo the Git push.
 
 ## Scientific and engineering qualification — explicitly unresolved
 
@@ -38,4 +39,4 @@ These qualification gaps are **documented limitations**, not grounds to discard 
 
 The study demonstrates a meaningful **control-performance versus actuator-duty and structural-load trade-off**, not an unqualified controller improvement. In the 15/18 m/s paired study the modified controller reduced rotor-speed RMS error versus the retuned R4 baseline. It also raised pitch travel at both conditions and tower-base short-term DEL at 18 m/s. The provisional 5% mean peak-overspeed screen was not met.
 
-**Disposition:** the simulation research is completed and its contents have been reviewed for portfolio use. The repository remains **private until the owner performs account-level credential revocation and the deliberate visibility change**. No additional simulations are required to publish the existing findings with the documented boundaries.
+**Disposition:** the simulation research and public portfolio release are complete. Deployment and full independent reproduction remain unverified as described above. Account-level revocation of any previously exposed token remains a separate security obligation; no additional simulations are required for the portfolio release.
