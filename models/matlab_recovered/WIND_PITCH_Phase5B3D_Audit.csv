@@ -1,0 +1,8 @@
+Check,Pass
+Initial rotor speed,1
+Pre-disturbance equilibrium,1
+Initial generator torque,1
+Initial electrical power,1
+Generator torque cap,1
+Generator torque slew,1
+Electrical-power identity,1

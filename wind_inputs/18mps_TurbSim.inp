@@ -1,0 +1,75 @@
+---------TurbSim v2.* Input File------------------------
+WIND-PITCH Phase 7E reproducible turbulence pilot
+---------Runtime Options-----------------------------------
+False Echo - Echo input data
+20261218 RandSeed1 - First random seed
+"RanLux" RandSeed2 - Second random seed
+False WrBHHTP - Binary hub-height parameters
+False WrFHHTP - Formatted hub-height parameters
+False WrADHH - AeroDyn hub-height output
+True WrADFF - Generate TurbSim BTS full-field output
+False WrBLFF - Bladed-format output
+True WrADTWR - Tower wind output
+False WrHAWCFF - HAWC output
+False WrFMTFF - Formatted full-field output
+False WrACT - Coherent turbulence output
+0 ScaleIEC - No forced scaling
+
+--------Turbine/Model Specifications-----------------------
+31 NumGrid_Z - Vertical grid points
+31 NumGrid_Y - Horizontal grid points
+0.05 TimeStep - Wind sampling interval
+810 AnalysisTime - Simulated wind duration
+"ALL" UsableTime - Use all available wind data
+90 HubHt - Turbine hub height in meters
+160 GridHeight - Wind grid height in meters
+160 GridWidth - Wind grid width in meters
+0 VFlowAng - Vertical flow angle
+0 HFlowAng - Horizontal flow angle
+
+--------Meteorological Boundary Conditions-------------------
+"IECKAI" TurbModel - IEC Kaimal spectrum
+"unused" UserFile - Not used
+"1-ed3" IECstandard - IEC 61400-1 edition 3 model
+"B" IECturbc - IEC turbulence characteristic B
+"NTM" IEC_WindType - Normal turbulence model
+"default" ETMc - Extreme turbulence parameter
+"PL" WindProfileType - Power law profile
+"unused" ProfileFile - No user profile
+90 RefHt - Wind reference height
+18 URef - Reference mean wind speed in m/s
+"default" ZJetMax - Not used
+0.14 PLExp - Power law shear exponent
+"default" Z0 - Roughness
+
+--------Non-IEC Meteorological Boundary Conditions------------
+"default" Latitude - Site latitude
+0.05 RICH_NO - Richardson number
+"default" UStar - Friction velocity
+"default" ZI - Mixing layer depth
+"default" PC_UW - Reynolds stress
+"default" PC_UV - Reynolds stress
+"default" PC_VW - Reynolds stress
+
+--------Spatial Coherence Parameters----------------------------
+"default" SCMod1 - Longitudinal coherence
+"default" SCMod2 - Lateral coherence
+"default" SCMod3 - Vertical coherence
+"default" InCDec1 - Longitudinal parameters
+"default" InCDec2 - Lateral parameters
+"default" InCDec3 - Vertical parameters
+"default" CohExp - Coherence exponent
+
+--------Coherent Turbulence Scaling Parameters-------------------
+"unused" CTEventPath - Not used
+"Random" CTEventFile - Not used
+True Randomize - Not used
+1 DistScl - Not used
+0.5 CTLy - Not used
+0.5 CTLz - Not used
+10 CTStartTime - Not used
+
+====================================================
+! End of TurbSim input
+
+====================================================

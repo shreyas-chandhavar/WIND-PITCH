@@ -1,0 +1,10 @@
+Check,Pass
+Rated initial torque,1
+Demand exceeds torque cap,1
+Torque cap activated,1
+Realized torque within limits,1
+Positive slew compliance,1
+Negative slew compliance,1
+Positive slew activation,1
+Negative slew activation,1
+Electrical-power consistency,1

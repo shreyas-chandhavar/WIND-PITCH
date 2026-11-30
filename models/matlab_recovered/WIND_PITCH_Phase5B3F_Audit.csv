@@ -1,0 +1,8 @@
+Check,Pass
+Rated initial torque,1
+Uncapped demand exceeds torque cap,1
+Torque cap actively reached,1
+Realized torque within cap,1
+Torque slew compliance,1
+Torque slew limit activated,1
+Electrical-power consistency,1

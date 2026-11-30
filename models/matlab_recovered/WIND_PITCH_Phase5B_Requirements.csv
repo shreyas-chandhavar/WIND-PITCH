@@ -1,0 +1,11 @@
+ReqID,Requirement,Basis,Status
+REF-01,Rated rotor speed = 12.1 rpm,Published NREL reference,Reference established
+REF-02,NREL reference maximum pitch rate = 8 deg/s,Published NREL reference,Reference established
+SCR-01,Peak overspeed <= 5 percent,Provisional research target,Not achieved in full matrix
+SCR-02,Peak underspeed <= 5 percent,Provisional research target,Scenario dependent
+SCR-03,RMS speed error <= 0.25 rpm,Provisional research target,Scenario dependent
+SCR-04,Recovery within 1 percent in 30 s,Provisional research target,Scenario dependent
+MOD-01,Remain inside aerodynamic table,Internal simulation check,Evaluated in Phase 5A
+VAL-01,Compare equilibrium pitch to NREL reference,Published-data comparison,Diagnostic comparison available
+VAL-02,Investigate pitch sensitivity discrepancy,Model discrepancy investigation,Investigation required
+SAF-01,Validate protection and structural limits,Industrial verification gap,Not verified

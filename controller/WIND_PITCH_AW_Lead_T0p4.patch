@@ -1,0 +1,71 @@
+--- a/rosco/controller/src/Controllers.f90
++++ b/rosco/controller/src/Controllers.f90
+@@ -39,6 +39,11 @@
+ 
+         ! Allocate Variables:
+         INTEGER(IntKi)                                  :: K            ! Index used for looping through blades.
++        ! WIND-PITCH AW-V1: research-only tracking
++        INTEGER(IntKi) :: WP_PI_Index
++        REAL(DbKi) :: WP_PreRateCommand
++        REAL(DbKi), PARAMETER :: WP_TrackingTime = 1.0_DbKi
++
+ 
+         CHARACTER(*),               PARAMETER           :: RoutineName = 'PitchControl'
+ 
+@@ -65,7 +70,24 @@
+         LocalVar%PC_TF = interp1d(CntrPar%PC_GS_angles, CntrPar%PC_GS_TF, LocalVar%BlPitchCMeasF, ErrVar) ! TF gains (derivative filter) !NJA - need to clarify
+         
+         ! Compute the collective pitch command associated with the proportional and integral gains:
++        WP_PI_Index = objInst%instPI
+         LocalVar%PC_PitComT = PIController(LocalVar%PC_SpdErr, LocalVar%PC_KP, LocalVar%PC_KI, LocalVar%PC_MinPit, LocalVar%PC_MaxPit, LocalVar%DT, LocalVar%BlPitch(1), LocalVar%piP, LocalVar%restart, objInst%instPI)
++
++        ! WIND-PITCH LEAD-V1: research-only early pitch demand.
++        ! Applicable to the first-order generator speed filter.
++        IF ((LocalVar%PC_State == PC_State_Enabled) .AND. &
++            (CntrPar%F_LPFType == 1) .AND. &
++            (.NOT. LocalVar%restart)) THEN
++
++            LocalVar%PC_PitComT = LocalVar%PC_PitComT + &
++                MIN(0.0261799387799149_DbKi, &
++                MAX(0.0_DbKi, &
++                -LocalVar%PC_KP * 0.40000000_DbKi * &
++                CntrPar%F_LPFCornerFreq * &
++                (LocalVar%GenSpeed-LocalVar%GenSpeedF)))
++
++        ENDIF
++
+         DebugVar%PC_PICommand = LocalVar%PC_PitComT
+ 
+         ! Find individual pitch control contribution
+@@ -100,7 +122,31 @@
+         
+         ! Saturate collective pitch commands:
+         LocalVar%PC_PitComT = saturate(LocalVar%PC_PitComT, LocalVar%PC_MinPit, CntrPar%PC_MaxPit)                    ! Saturate the overall command using the pitch angle limits
++        WP_PreRateCommand = LocalVar%PC_PitComT
+         LocalVar%PC_PitComT = ratelimit(LocalVar%PC_PitComT, CntrPar%PC_MinRat, CntrPar%PC_MaxRat, LocalVar%DT, LocalVar%restart, LocalVar%rlP,objInst%instRL,LocalVar%BlPitchCMeas) ! Saturate the overall command of blade K using the pitch rate limit
++
++        ! WIND-PITCH AW-V1: rate-limit tracking anti-windup.
++        ! Commands and integral state are expressed in radians.
++        ! Active only when pitch PI control is enabled.
++        IF ((LocalVar%PC_State == PC_State_Enabled) .AND. &
++            (.NOT. LocalVar%restart) .AND. &
++            (LocalVar%DT > 0.0_DbKi)) THEN
++
++            LocalVar%piP%ITerm(WP_PI_Index) = &
++                LocalVar%piP%ITerm(WP_PI_Index) + &
++                (LocalVar%DT / WP_TrackingTime) * &
++                (LocalVar%PC_PitComT - WP_PreRateCommand)
++
++            ! Retain ROSCO's original integral bounds.
++            LocalVar%piP%ITerm(WP_PI_Index) = &
++                saturate(LocalVar%piP%ITerm(WP_PI_Index), &
++                CntrPar%PC_MinPit, CntrPar%PC_MaxPit)
++
++            LocalVar%piP%ITermLast(WP_PI_Index) = &
++                LocalVar%piP%ITerm(WP_PI_Index)
++
++        ENDIF
++
+         LocalVar%PC_PitComT_Last = LocalVar%PC_PitComT
+ 
+         ! Combine and saturate all individual pitch commands in software

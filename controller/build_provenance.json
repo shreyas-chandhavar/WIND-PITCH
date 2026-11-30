@@ -1,0 +1,13 @@
+{
+  "upstream": "ROSCO v2.10.6",
+  "modified_file": "rosco/controller/src/Controllers.f90",
+  "baseline_source_sha256": "97c666368afafbd4d0311fbcdb6a94ac036a133e938dc857e39568782e81a46d",
+  "candidate_source_sha256": "de174a8cfb2884afcaf7f10fef863fc9f8f723fe47738bffccb5fd767ea59a97",
+  "baseline_controller_sha256": "ec281f18fce4433ad59668113d20ca2fae91a6347fe6f75add12b8edf2ec598f",
+  "modified_controller_sha256": "2b7012b66a56237f0ccb991d699fa38dfcfae5ea061590897b2109b292d8f83d",
+  "patch_sha256": "0e52b5b9d13272aecb90849d9f0174a031ea469b9e96afe3e67a77c135908ea0",
+  "patch_roundtrip_verified": true,
+  "cmake_source_directory_matched": true,
+  "source_binary_content_provenance": "Build directory identified, but exact source-to-binary reproducibility not independently established",
+  "new_simulations": 0
+}

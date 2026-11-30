@@ -1,0 +1,10 @@
+{
+  "input_archive": "WIND_PITCH_AeroPlant_v03.zip",
+  "archive_files": 143,
+  "selected_publication_files": 112,
+  "matlab_scripts": 39,
+  "simulink_models": 16,
+  "models_zip_integrity": "PASS",
+  "missing_literal_model_data_references": [],
+  "provenance_notes": "Static source/archive checks only; MATLAB model simulation not executed here. OpenFAST numerical results from user supplied logs, not independently re-run in this tool session."
+}

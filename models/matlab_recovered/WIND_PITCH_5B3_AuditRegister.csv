@@ -1,0 +1,10 @@
+ID,Finding,Priority,Status
+AERO-01,Cp maximum differs from original NREL reference,High,Difference quantified
+AERO-02,Steady Cp sensitivities differ from frozen-wake FAST,High,Difference explained; not independently validated
+GEN-01,Generator speed-input architecture requires review,High,Direct rotor speed
+GEN-02,Generator torque magnitude limits require verification,High,Implementation inspection required
+GEN-03,Generator torque-rate limits require verification,High,Implementation inspection required
+ACT-01,Actuator lag is a hypothetical research parameter,Medium,Assumption documented
+DYN-01,Single equivalent-inertia drivetrain approximation,Medium,Reduced-order modeling limitation
+SAFE-01,No demonstrated supervisory overspeed protection,Critical,Not verified
+VAL-01,Independent OpenFAST benchmark required,High,Pending

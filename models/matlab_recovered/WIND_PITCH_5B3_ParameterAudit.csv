@@ -1,0 +1,17 @@
+Parameter,Value,Found
+N,97,1
+eta_gen,0.944,1
+J_eq_LSS,43784725.444,1
+J_rotor_LSS,NaN,0
+J_gen_HSS,NaN,0
+P_elec,NaN,0
+P_mech,NaN,0
+T_gen_rated_HSS,43093.55,1
+tau_act_s,0.3,1
+tau_meas_s,0.2,1
+tau_meas,NaN,0
+tau_filter_s,NaN,0
+pitch_max_rate_deg_s,8,1
+Tt_aw_s,1,1
+rho,1.225,1
+R,63,1

@@ -1,0 +1,74 @@
+{
+  "README.md": {
+    "size_bytes": 2371,
+    "sha256": "cf8c1f7570dc8cf0f47505be547f3e206595230b7af606e1c2017a6271105b0b"
+  },
+  "controller/WIND_PITCH_AW_Lead_T0p4.patch": {
+    "size_bytes": 3386,
+    "sha256": "0e52b5b9d13272aecb90849d9f0174a031ea469b9e96afe3e67a77c135908ea0"
+  },
+  "controller/build_provenance.json": {
+    "size_bytes": 815,
+    "sha256": "8558b6712f9940a4a0529db54858bce01bc9b0f21ad271e9ed56083d2abb6232"
+  },
+  "controller/configs/AW_Lead_DISCON.IN": {
+    "size_bytes": 32759,
+    "sha256": "1ed2eff6c67193107218484442805a71cfcbb7e03dcea11d5ba7cf8a3598a2a8"
+  },
+  "controller/configs/R4_DISCON.IN": {
+    "size_bytes": 33211,
+    "sha256": "2ef0e34a157876cb7aca3fa1838ad0727b462223dd3e059dc8289cf70556969d"
+  },
+  "data/15mps_SixSeed_Cases.csv": {
+    "size_bytes": 6394,
+    "sha256": "23a25772beee8c7bc53de1d60bd703e747de32f4bfc1018a93fe2eb2c5b45e09"
+  },
+  "data/18mps_SixSeed_Cases.csv": {
+    "size_bytes": 3987,
+    "sha256": "2cd337653d7f0a8ea963e3abf2e0964a8f2a4b890b28f156ed38fa1387f541dd"
+  },
+  "data/OperatingEnvelope.csv": {
+    "size_bytes": 3515,
+    "sha256": "ad93f1797e50268856bb495c0b5db15d41ddb3269ccb551d221fbca6f1e50dbc"
+  },
+  "data/PitchRatePrecision.csv": {
+    "size_bytes": 783,
+    "sha256": "0f8f828974cd07aaa527af0c661b2d7fd80b3be126cd4d424389f63dd3785e8e"
+  },
+  "data/TowerVariance.csv": {
+    "size_bytes": 3466,
+    "sha256": "e42eca65612eac2a714b0ddb5f119e2c69234d372221ec1a585bad8a2d0b7c55"
+  },
+  "data/TradeoffMatrix.csv": {
+    "size_bytes": 1740,
+    "sha256": "0d107b063f43e2c5fafed14a799496d1a11a9e90c33aa50ca3872ac60e8ed6f1"
+  },
+  "docs/EngineeringReview.md": {
+    "size_bytes": 2576,
+    "sha256": "9ca66d807dedd1a7c68b92a6a7dd76af0db042e7309c064f0cd4060a0d1762d0"
+  },
+  "figures/PitchTravel_by_seed.png": {
+    "size_bytes": 50060,
+    "sha256": "a15033daeb82f2f3b8543b3e84304816ad4d888019ed4dd9dfabd2abc84659ee"
+  },
+  "figures/SpeedRMS_by_seed.png": {
+    "size_bytes": 54643,
+    "sha256": "8b0909a899e19c1e0279a818c790b2c4416d3929569c1c9f6446bc99a3e1a427"
+  },
+  "figures/TowerDEL_by_seed.png": {
+    "size_bytes": 58404,
+    "sha256": "2877c4130db9790d6a301da529604ffa644f665347f20562be20b76faaef99cc"
+  },
+  "third_party/ROSCO_LICENSE.txt": {
+    "size_bytes": 11335,
+    "sha256": "72b1578082d854e59f9062bb57fa5ffa6a1e26b792924b7ff1038f2ff7df0a9f"
+  },
+  "wind_inputs/15mps_TurbSim.inp": {
+    "size_bytes": 2726,
+    "sha256": "34afb429eaacb7982a3816bfb81e71d60a5afd26d33bdd6ee248b754c309737e"
+  },
+  "wind_inputs/18mps_TurbSim.inp": {
+    "size_bytes": 2726,
+    "sha256": "546679a9cc37d4caf003efb40510e99776fa88795546b62e289f1ce8a3a337f2"
+  }
+}
