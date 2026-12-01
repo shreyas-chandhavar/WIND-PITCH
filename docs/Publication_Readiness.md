@@ -23,7 +23,7 @@
 - [x] **Conservative project rights status documented:** original independent materials are not offered under a separate open-source license; upstream license obligations remain preserved. A future permissive license would need the author's explicit decision. See [Rights and Attribution](../RIGHTS_AND_ATTRIBUTION.md).
 - [x] **Manifest maintenance:** refreshed the package-level README hash/size record after the presentation revision; the 112 original MATLAB/Simulink source hashes were not modified.
 - [x] **Public visibility:** GitHub reports the WIND-PITCH repository as public on 30 November 2026; the main branch and project documentation are accessible.
-- [ ] **Account security:** revoke the previously exposed GitHub personal access token if it remains active; revocation status cannot be checked using the repository connector. Revocation does not undo the Git push.
+- [x] **Account security:** repository owner confirmed deletion of the previously exposed access token on 1 December 2026. Credential-management changes are not independently verifiable through the repository connector.
 
 ## Scientific and engineering qualification — explicitly unresolved
 
